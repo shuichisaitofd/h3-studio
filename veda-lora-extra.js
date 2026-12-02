@@ -21,7 +21,8 @@ const extras=[
  {id:'veda-eros-motionbooster-v2',name:'Eros Motion Booster V2',filename:'Eros_MotionBooster_V2.safetensors',originalFilename:'Eros_MotionBooster_V2.safetensors',sha256:'',defaultStrength:1},
  {id:'veda-eros-plora',name:'Eros PLoRA',filename:'Eros_PLoRA.safetensors',originalFilename:'Eros_PLoRA.safetensors',sha256:'',defaultStrength:1},
  {id:'veda-eros-silveranel-warmup',name:'Eros Silver Anel Warmup',filename:'Eros_SilverAnel_Warmup.safetensors',originalFilename:'Eros_SilverAnel_Warmup.safetensors',sha256:'',defaultStrength:1},
- {id:'veda-eros-slopbounce',name:'Eros Slop Bounce',filename:'Eros_SlopBounce.safetensors',originalFilename:'Eros_SlopBounce.safetensors',sha256:'',defaultStrength:1}
+ {id:'veda-eros-slopbounce',name:'Eros Slop Bounce',filename:'Eros_SlopBounce.safetensors',originalFilename:'Eros_SlopBounce.safetensors',sha256:'',defaultStrength:1},
+ {id:'veda-pornmaster-fast-motion-slider-v1',name:'PornMaster MMH3 Fast Motion Slider V1',filename:'PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors',originalFilename:'PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors',sha256:'',defaultStrength:1}
 ];
 try{
   const lib=JSON.parse(localStorage.getItem(KEY)||'[]');
