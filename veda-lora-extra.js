@@ -24,7 +24,20 @@ const extras=[
  {id:'veda-eros-slopbounce',name:'Eros Slop Bounce',filename:'Eros_SlopBounce.safetensors',originalFilename:'Eros_SlopBounce.safetensors',sha256:'',defaultStrength:1},
  {id:'veda-pornmaster-fast-motion-slider-v1',name:'PornMaster MMH3 Fast Motion Slider V1',filename:'PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors',originalFilename:'PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors',sha256:'',defaultStrength:1},
  {id:'veda-h3-base-dildo-v1',name:'H3 Base Dildo v1.0',filename:'h3_base_dildo_v1.0_9250.safetensors',originalFilename:'h3_base_dildo_v1.0_9250.safetensors',sha256:'',defaultStrength:1},
- {id:'veda-mm-h3-dildo-ride',name:'MM-H3 Dildo Ride',filename:'MM-H3.2520-.2520Dildo.2520Ride.safetensors',originalFilename:'MM-H3.2520-.2520Dildo.2520Ride.safetensors',sha256:'',defaultStrength:1}
+ {id:'veda-mm-h3-dildo-ride',name:'MM-H3 Dildo Ride',filename:'MM-H3.2520-.2520Dildo.2520Ride.safetensors',originalFilename:'MM-H3.2520-.2520Dildo.2520Ride.safetensors',sha256:'',defaultStrength:1},
+ {id:'veda-eros-nsfwunlocked3',name:'Eros NSFW Unlocked 3',filename:'NSFWunlocked3_e995_r12.safetensors',originalFilename:'NSFWunlocked3_e995_r12.safetensors',sha256:'',defaultStrength:0.6},
+ {id:'veda-eros-vbvr',name:'Eros VBVR',filename:'VBVR_e995_r48.safetensors',originalFilename:'VBVR_e995_r48.safetensors',sha256:'',defaultStrength:1},
+ {id:'veda-eros-breastplay',name:'Eros Breast Play',filename:'breastplay_e995_r8.safetensors',originalFilename:'breastplay_e995_r8.safetensors',sha256:'',defaultStrength:0.7},
+ {id:'veda-eros-female-masturbation',name:'Eros Female Masturbation',filename:'female_masturbation_e995_r8.safetensors',originalFilename:'female_masturbation_e995_r8.safetensors',sha256:'',defaultStrength:0.7},
+ {id:'veda-eros-lactation',name:'Eros Lactation',filename:'lactation-minimax_h3-v1.e02850_rank6.safetensors',originalFilename:'lactation-minimax_h3-v1.e02850_rank6.safetensors',sha256:'',defaultStrength:0.8},
+ {id:'veda-eros-missionary',name:'Eros Missionary',filename:'missionary_e995_r8.safetensors',originalFilename:'missionary_e995_r8.safetensors',sha256:'',defaultStrength:0.8},
+ {id:'veda-eros-skinny-fat',name:'Eros Skinny-Fat Slider',filename:'skinny-fat_slider_e995_r10.safetensors',originalFilename:'skinny-fat_slider_e995_r10.safetensors',sha256:'',defaultStrength:1},
+ {id:'veda-eros-slop-twerk',name:'Eros Slop Twerk',filename:'slop_twerk_e995_r8.safetensors',originalFilename:'slop_twerk_e995_r8.safetensors',sha256:'',defaultStrength:1},
+ {id:'veda-eros-smooth-slowmotion',name:'Eros Smooth Slowmotion',filename:'smooth_slowmotion_e995_r8.safetensors',originalFilename:'smooth_slowmotion_e995_r8.safetensors',sha256:'',defaultStrength:0.6},
+ {id:'veda-eros-synth-pussy',name:'Eros Synth Pussy',filename:'synth_pussy_e995_r8.safetensors',originalFilename:'synth_pussy_e995_r8.safetensors',sha256:'',defaultStrength:0.7},
+ {id:'veda-eros-throatfuck',name:'Eros Throatfuck',filename:'throatfuck_e995_r11.safetensors',originalFilename:'throatfuck_e995_r11.safetensors',sha256:'',defaultStrength:0.6},
+ {id:'veda-eros-titfuck101',name:'Eros Titfuck101',filename:'titfuck101_e995_r8.safetensors',originalFilename:'titfuck101_e995_r8.safetensors',sha256:'',defaultStrength:0.8},
+ {id:'veda-eros-tongue-kiss-merge',name:'Eros Tongue Kiss Merge',filename:'tongue_kiss_merge_e995_r8.safetensors',originalFilename:'tongue_kiss_merge_e995_r8.safetensors',sha256:'',defaultStrength:0.6}
 ];
 try{
   const lib=JSON.parse(localStorage.getItem(KEY)||'[]');
